@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Messages — Ekantar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="siteHeader" data-variant="light" class="light">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <svg class="mark" viewBox="0 0 32 32" fill="none"><path d="M16 27.5c-.5 0-1-.17-1.4-.5C9 22.3 4 17.8 4 12.4 4 8.3 7.2 5 11.2 5c2.2 0 4.3 1.05 5.6 2.7C18.1 6.05 20.2 5 22.4 5 26.4 5 29.6 8.3 29.6 12.4c0 5.4-5 9.9-10.6 14.6-.4.33-.9.5-1.4.5H16z" stroke="#C9A15E" stroke-width="1.6" fill="none"/><circle cx="16" cy="14" r="2.4" fill="#C9A15E"/></svg>
+        Ekantar
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="messages.html" class="active">Messages</a></li>
+        <li><a href="about.html">Why Ekantar</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="profile.html" class="nav-avatar">S</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<section style="padding:120px 0 100px; background:var(--cream);">
+  <div class="container">
+    <h1 class="display" style="font-size:28px; margin-bottom:24px;">Messages</h1>
+
+    <div class="inbox-shell">
+      <div class="conv-list">
+        <div class="conv-search">
+          <input type="text" placeholder="Search conversations">
+        </div>
+
+        <div class="conv-item active" data-thread="priya">
+          <div class="conv-avatar g1">P</div>
+          <div class="conv-meta">
+            <div class="conv-name-row"><span class="conv-name">Priya</span><span class="conv-time">2m</span></div>
+            <div class="conv-snippet">Never been, adding it to my list right now 😊</div>
+          </div>
+        </div>
+
+        <div class="conv-item" data-thread="rohan">
+          <div class="conv-avatar g2">R</div>
+          <div class="conv-meta">
+            <div class="conv-name-row"><span class="conv-name">Rohan</span><span class="conv-time">1h</span></div>
+            <div class="conv-snippet">No way! Which area?</div>
+          </div>
+          <div class="conv-unread"></div>
+        </div>
+
+        <div class="conv-item" data-thread="nadia">
+          <div class="conv-avatar g3">N</div>
+          <div class="conv-meta">
+            <div class="conv-name-row"><span class="conv-name">Nadia</span><span class="conv-time">Yesterday</span></div>
+            <div class="conv-snippet">Adding that to my travel list ✈️</div>
+          </div>
+        </div>
+
+        <div class="conv-item" data-thread="karim">
+          <div class="conv-avatar g4">K</div>
+          <div class="conv-meta">
+            <div class="conv-name-row"><span class="conv-name">Karim</span><span class="conv-time">2d</span></div>
+            <div class="conv-snippet">Thursday evening works well for me.</div>
+          </div>
+          <div class="conv-unread"></div>
+        </div>
+      </div>
+
+      <div class="chat-panel">
+        <div class="chat-head">
+          <div class="conv-avatar g1" id="chatHeadAvatar">P</div>
+          <div>
+            <div class="chat-head-name" id="chatHeadName">Priya</div>
+            <div class="chat-head-status"><span class="dot-online" style="width:7px;height:7px;border-radius:50%;background:#4CB871;display:inline-block;"></span>Active now</div>
+          </div>
+        </div>
+        <div class="chat-body" id="chatBody">
+          <div class="msg them">Hi! I saw we both love hiking — any favourite trail?</div>
+          <div class="msg me">Yes! Sandakphu is my go-to. You?</div>
+          <div class="msg them">Never been, adding it to my list right now 😊</div>
+        </div>
+        <form class="chat-input-row" id="chatInputRow">
+          <input type="text" id="chatInput" placeholder="Write a message…" autocomplete="off">
+          <button type="submit" class="send-btn" aria-label="Send message">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-bottom" style="border-top:none; padding-top:0;">
+      <span>© 2026 Ekantar. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

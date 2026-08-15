@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover — Ekantar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <svg class="mark" viewBox="0 0 32 32" fill="none"><path d="M16 27.5c-.5 0-1-.17-1.4-.5C9 22.3 4 17.8 4 12.4 4 8.3 7.2 5 11.2 5c2.2 0 4.3 1.05 5.6 2.7C18.1 6.05 20.2 5 22.4 5 26.4 5 29.6 8.3 29.6 12.4c0 5.4-5 9.9-10.6 14.6-.4.33-.9.5-1.4.5H16z" stroke="#E7D2A0" stroke-width="1.6" fill="none"/><circle cx="16" cy="14" r="2.4" fill="#E7D2A0"/></svg>
+        Ekantar
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html" class="active">Discover</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="about.html">Why Ekantar</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="messages.html" title="Messages" style="color:#fff; display:flex; align-items:center;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v12H7l-3 3V4z"/></svg>
+        </a>
+        <a href="profile.html" class="nav-avatar">S</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container inner">
+    <span class="page-kicker">Discover</span>
+    <h1>Members waiting to meet someone like you</h1>
+    <p>Every profile below is ID-verified. Refine by country, age and interests to find people worth a conversation.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="discover-layout">
+
+      <aside class="filter-panel">
+        <h3>Filters</h3>
+
+        <div class="filter-group">
+          <label for="countryFilter">Country</label>
+          <select id="countryFilter">
+            <option value="all">All countries</option>
+            <option value="in">India</option>
+            <option value="bd">Bangladesh</option>
+            <option value="uk">United Kingdom</option>
+            <option value="ae">UAE</option>
+            <option value="us">United States</option>
+            <option value="ca">Canada</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="ageRange">Minimum age</label>
+          <div class="range-row">
+            <input type="range" id="ageRange" min="21" max="45" value="24">
+            <span class="range-out" id="ageOut">24 yrs+</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label for="distRange">Distance</label>
+          <div class="range-row">
+            <input type="range" id="distRange" min="5" max="500" value="150">
+            <span class="range-out" id="distOut">150 km</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label>Interests</label>
+          <div class="chip-row">
+            <span class="chip">Travel</span>
+            <span class="chip">Fitness</span>
+            <span class="chip">Reading</span>
+            <span class="chip">Cooking</span>
+            <span class="chip">Music</span>
+            <span class="chip">Faith</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="toggle-row">
+            <label style="margin:0; text-transform:none; font-weight:700; color:var(--ink);">Verified only</label>
+            <label class="switch">
+              <input type="checkbox" id="verifiedOnly" checked>
+              <span class="track"></span>
+            </label>
+          </div>
+          <div class="toggle-row">
+            <label style="margin:0; text-transform:none; font-weight:700; color:var(--ink);">Online now</label>
+            <label class="switch">
+              <input type="checkbox">
+              <span class="track"></span>
+            </label>
+          </div>
+        </div>
+
+        <a href="#" class="btn btn-dark btn-block">Apply filters</a>
+      </aside>
+
+      <div>
+        <div class="discover-top">
+          <div>
+            <h1 class="display" style="font-size:24px;">Recommended for you</h1>
+            <div class="result-count" id="resultCount">8 members match your filters</div>
+          </div>
+          <select class="sort-select">
+            <option>Sort: Best match</option>
+            <option>Sort: Newest members</option>
+            <option>Sort: Recently active</option>
+          </select>
+        </div>
+
+        <div class="match-grid" id="matchGrid">
+
+          <div class="match-card" data-country="in" data-verified="true">
+            <div class="match-photo g1">
+              <span>P</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Priya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+              <span class="match-online"><span class="dot-online"></span>Online now</span>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Priya</span><span class="match-age">27</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Bengaluru, India</div>
+              <div class="tag-row"><span class="tag">Travel</span><span class="tag">Yoga</span><span class="tag">Reading</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="uk" data-verified="true">
+            <div class="match-photo g2">
+              <span>R</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Rohan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Rohan</span><span class="match-age">31</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>London, UK</div>
+              <div class="tag-row"><span class="tag">Cricket</span><span class="tag">Cooking</span><span class="tag">Startups</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="ae" data-verified="true">
+            <div class="match-photo g3">
+              <span>N</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Nadia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+              <span class="match-online"><span class="dot-online"></span>Online now</span>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Nadia</span><span class="match-age">26</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Dubai, UAE</div>
+              <div class="tag-row"><span class="tag">Photography</span><span class="tag">Beach</span><span class="tag">Faith</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="us" data-verified="false">
+            <div class="match-photo g4">
+              <span>K</span>
+              <button class="like-btn" aria-label="Like Karim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Karim</span><span class="match-age">29</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>New York, USA</div>
+              <div class="tag-row"><span class="tag">Music</span><span class="tag">Hiking</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="in" data-verified="true">
+            <div class="match-photo g5">
+              <span>A</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Ayesha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+              <span class="match-online"><span class="dot-online"></span>Online now</span>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Ayesha</span><span class="match-age">28</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Mumbai, India</div>
+              <div class="tag-row"><span class="tag">Design</span><span class="tag">Coffee</span><span class="tag">Dogs</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="ca" data-verified="true">
+            <div class="match-photo g6">
+              <span>S</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Sam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Sam</span><span class="match-age">33</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Toronto, Canada</div>
+              <div class="tag-row"><span class="tag">Cricket</span><span class="tag">Movies</span><span class="tag">Baking</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="bd" data-verified="true">
+            <div class="match-photo g3">
+              <span>F</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Farhan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+              <span class="match-online"><span class="dot-online"></span>Online now</span>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Farhan</span><span class="match-age">30</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Chattogram, Bangladesh</div>
+              <div class="tag-row"><span class="tag">Football</span><span class="tag">Faith</span><span class="tag">Travel</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+          <div class="match-card" data-country="in" data-verified="true">
+            <div class="match-photo g4">
+              <span>M</span>
+              <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4 4 10-10"/></svg>Verified</span>
+              <button class="like-btn" aria-label="Like Meera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 8.6c0 5-8.8 10.4-8.8 10.4S3.2 13.6 3.2 8.6a5.4 5.4 0 0 1 9.6-3.4A5.4 5.4 0 0 1 20.8 8.6z"/></svg></button>
+            </div>
+            <div class="match-body">
+              <div class="match-name-row"><span class="match-name">Meera</span><span class="match-age">25</span></div>
+              <div class="match-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Delhi, India</div>
+              <div class="tag-row"><span class="tag">Dance</span><span class="tag">Fitness</span></div>
+              <div class="match-actions"><a href="profile.html" class="btn btn-dark btn-sm btn-block">View profile</a></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-bottom" style="border-top:none; padding-top:0;">
+      <span>© 2026 Ekantar. All rights reserved.</span>
+      <div class="foot-social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 8h2V4h-2a4 4 0 0 0-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

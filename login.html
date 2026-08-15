@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — Ekantar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-wrap">
+  <div class="auth-visual">
+    <div class="auth-visual-inner">
+      <a href="index.html" class="logo">
+        <svg class="mark" viewBox="0 0 32 32" fill="none"><path d="M16 27.5c-.5 0-1-.17-1.4-.5C9 22.3 4 17.8 4 12.4 4 8.3 7.2 5 11.2 5c2.2 0 4.3 1.05 5.6 2.7C18.1 6.05 20.2 5 22.4 5 26.4 5 29.6 8.3 29.6 12.4c0 5.4-5 9.9-10.6 14.6-.4.33-.9.5-1.4.5H16z" stroke="#E7D2A0" stroke-width="1.6" fill="none"/><circle cx="16" cy="14" r="2.4" fill="#E7D2A0"/></svg>
+        Ekantar
+      </a>
+      <blockquote>"We matched while I was still in Dhaka and he was in Toronto. Verified video calls made the distance feel a lot less risky."</blockquote>
+      <cite>— Ayesha, matched in Dhaka &amp; Toronto</cite>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-box">
+      <h1 class="display">Welcome back</h1>
+      <p>Log in to continue your conversations.</p>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="loginEmail">Email address</label>
+          <input type="email" id="loginEmail" required>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" required>
+        </div>
+        <div class="checkbox-row" style="justify-content:space-between; display:flex; align-items:center;">
+          <label style="display:flex; align-items:center; gap:8px; font-size:13.5px;"><input type="checkbox" style="margin:0;"> Remember me</label>
+          <a href="#" style="font-size:13.5px; font-weight:700; color:var(--rose-deep);">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Log in</button>
+      </form>
+
+      <div class="auth-divider">or</div>
+      <a href="#" class="btn btn-ghost-dark btn-block" style="margin-bottom:10px;">Continue with Google</a>
+      <div class="auth-foot">New to Ekantar? <a href="signup.html">Create a free profile</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

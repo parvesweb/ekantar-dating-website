@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Ekantar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-wrap">
+  <div class="auth-visual">
+    <div class="auth-visual-inner">
+      <a href="index.html" class="logo">
+        <svg class="mark" viewBox="0 0 32 32" fill="none"><path d="M16 27.5c-.5 0-1-.17-1.4-.5C9 22.3 4 17.8 4 12.4 4 8.3 7.2 5 11.2 5c2.2 0 4.3 1.05 5.6 2.7C18.1 6.05 20.2 5 22.4 5 26.4 5 29.6 8.3 29.6 12.4c0 5.4-5 9.9-10.6 14.6-.4.33-.9.5-1.4.5H16z" stroke="#E7D2A0" stroke-width="1.6" fill="none"/><circle cx="16" cy="14" r="2.4" fill="#E7D2A0"/></svg>
+        Ekantar
+      </a>
+      <blockquote>"The ID verification is what got my parents comfortable with me trying an app in the first place."</blockquote>
+      <cite>— Priya, matched in Bengaluru &amp; Dubai</cite>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-box">
+      <h1 class="display">Create your profile</h1>
+      <p>Free to join. Takes about 3 minutes.</p>
+
+      <div class="step-indicator">
+        <div class="step-dot current"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-label" id="stepLabel">Step 1 of 3 · Basic info</div>
+
+      <form onsubmit="return false;">
+        <!-- STEP 1 -->
+        <div class="signup-step active">
+          <div class="field-row">
+            <div class="field">
+              <label for="firstName">First name</label>
+              <input type="text" id="firstName" required>
+              <div class="field-error">Please enter your first name</div>
+            </div>
+            <div class="field">
+              <label for="lastName">Last name</label>
+              <input type="text" id="lastName" required>
+              <div class="field-error">Please enter your last name</div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="signupEmail">Email address</label>
+            <input type="email" id="signupEmail" required>
+            <div class="field-error">Please enter a valid email</div>
+          </div>
+          <div class="field">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" required>
+            <div class="pw-strength"><div class="pw-strength-fill" id="pwStrengthFill"></div></div>
+            <div class="field-hint">Use 8+ characters with a number and a symbol.</div>
+          </div>
+          <div class="step-nav">
+            <button type="button" class="btn btn-gold btn-block step-next">Continue</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="signup-step">
+          <div class="field-row">
+            <div class="field">
+              <label for="dob">Date of birth</label>
+              <input type="date" id="dob" required>
+              <div class="field-error">Please enter your date of birth</div>
+            </div>
+            <div class="field">
+              <label for="gender">I am</label>
+              <select id="gender">
+                <option>Woman</option>
+                <option>Man</option>
+                <option>Non-binary</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="country">Country</label>
+              <select id="country">
+                <option>India</option>
+                <option>Bangladesh</option>
+                <option>United Kingdom</option>
+                <option>United Arab Emirates</option>
+                <option>United States</option>
+                <option>Canada</option>
+                <option>Australia</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="city">City</label>
+              <input type="text" id="city" required>
+              <div class="field-error">Please enter your city</div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="lookingFor">Looking for</label>
+            <select id="lookingFor">
+              <option>Long-term relationship</option>
+              <option>Marriage</option>
+              <option>Open to see what happens</option>
+            </select>
+          </div>
+          <div class="step-nav">
+            <button type="button" class="btn btn-ghost-dark step-back">Back</button>
+            <button type="button" class="btn btn-gold btn-block step-next">Continue</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="signup-step">
+          <div class="field">
+            <label for="idType">Government ID type</label>
+            <select id="idType">
+              <option>Passport</option>
+              <option>National ID card</option>
+              <option>Driving licence</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="idUpload">Upload ID (front side)</label>
+            <input type="file" id="idUpload">
+            <div class="field-hint">Used only to verify identity. Never shown on your public profile.</div>
+          </div>
+          <div class="checkbox-row">
+            <input type="checkbox" id="agreeTerms" required>
+            <label for="agreeTerms">I agree to Ekantar's Terms of Service, Privacy Policy and Community Guidelines, and confirm I am 18 years or older.</label>
+          </div>
+          <div class="step-nav">
+            <button type="button" class="btn btn-ghost-dark step-back">Back</button>
+            <button type="button" class="btn btn-gold btn-block step-next">Create my profile</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="auth-divider">or</div>
+      <a href="#" class="btn btn-ghost-dark btn-block" style="margin-bottom:10px;">Continue with Google</a>
+      <div class="auth-foot">Already have an account? <a href="login.html">Log in</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
